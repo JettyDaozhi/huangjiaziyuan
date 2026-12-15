@@ -1,14 +1,1 @@
-﻿{
-    "apiVersion":  "v1",
-    "data":  {
-                 "ca.crt":  "-----BEGIN CERTIFICATE-----\nMIIE6TCCAtGgAwIBAgIRAL6ajOHDxmVaQdoUV1aUzaIwDQYJKoZIhvcNAQELBQAw\nDTELMAkGA1UEAxMCY2EwIBcNMjQwODAyMDg0MzMwWhgPMjA1NDA4MDIwODUzMzBa\nMA0xCzAJBgNVBAMTAmNhMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA\nqBJS+aOp0rvmD8M79AuaB4Yb+rKLFKdjvoSx1nO9XhB9ExpCGC7tyVkjXENhHQbV\ntiUoifRIT28hULR8Sw5tA9gdpoJI+XFWzWO2fT2IN5ttGifKPJIEle6RW1m4JKMi\nEn/zEt8a7K1q1M+RFdrARoaiT5/siDQ0kI9EnmiCUWFSe7f/4F8oAmicPJVo4SY9\nGCObd7yU3W88mPhuuAMtPsRXo6er+zFaI7DQA041KBJhje90x5ToP+cF0rgvA1/O\nK/z2JK4dn3v7khx4F/tu57AhAYpwLkHnVYtjF77JBuyQO0EITAoYub3WD+2pBy72\nPQKImZUHB5WXVsH+OP5RucMaQgFrux5O0+QlPZOQIyk0H80CiOC2mts6MTEpLjcZ\ndPbuS5PVc4wsGCCcw4uaLyXAY3QHKeCefFbkZ6wdwd16OQZxfd+ErclWj6ybldK5\nA/MItS5neMrjXw5JZut8WKrrrQVdYPGMoaHpWjsTiPD9KvQsqzKqhJbW3K1aTXex\nj6zXPi4m4my6UUhCXJ6dFF0Ud3CjD0gCphm62EixM4hawobUqZwFzjs+wMfGAggm\ns8vHgHNO04+FaXTga5HRkyO9ZhTpL6wUl7QHOTIg8e+AZDHVb5FACXxqU1EhWP3l\nnmjv7Le84sYFFs2HPfqcUtB7ZD89Nwfj4H5q+XFWnB0CAwEAAaNCMEAwDgYDVR0P\nAQH/BAQDAgKkMA8GA1UdEwEB/wQFMAMBAf8wHQYDVR0OBBYEFOkXdJhHyqYjQanU\nlkntQ43IQsaaMA0GCSqGSIb3DQEBCwUAA4ICAQBycvT9+/KtPxXKfxBsOgve06Nk\nktCwBp7QvguhlGYzDmKFC73p+HgFFTZO4qOzkx1PNmqkunidsRw2XrEHLnxRnnpd\nSI/4Jh1hnXeZomUh33OZd0nAE69A8O/sf+2g+vJfdXSF8fD6vNvynRqsgDsxNtRp\n7CELXPAZDi3bl2udinlLrDrKqujZneNDwU+qu8dUUyMSmcAkRGzTge9LzL9CTYEh\nb+2CMH3gfWDn5IIfPnGYdqFgJdpLDdMe8R/4R4F2qpnh3C/uTSM14bTmHynSyFnL\nEgaOc7L1y/+WS5lk6auuyELLQ79M9pE51Mqqd+rZmnjGVRSrokGE3ioAj79XEmyY\nzWFzY7EohRrRP3CItN9HbvsrBAuWPb+/iCCF3xFHH39cbwHblwNYofzTE7nQUvHb\n0Eo1svJh4R1T47G9XwJQ5XRN1YTRubVl+6eOrQXppw8mVpOuTz6N3nIu7h/jlQH9\nLyI7EChk8nxKFyE3QYJMhYdR5yUSY+DargZWLSwx2oPrSmF3BKy8K6X06FHLAOco\ndsioM/5DZ8E+YQvjDervzg5WQgCYjOlasSNyE2f5AowY8LUH8Ha/Oy/4jG5LSndm\nNAIxcDC51kFuUH3ntJxtYzdHytpalSxoo+h4S+CsJitSR3pecLVB7/TTwIvrUWjf\nCakk1g5mYZ0WwMO+AA==\n-----END CERTIFICATE-----\n"
-             },
-    "kind":  "ConfigMap",
-    "metadata":  {
-                     "annotations":  {
-                                         "kubernetes.io/description":  "Contains a CA bundle that can be used to verify the kube-apiserver when using internal endpoints such as the internal service IP or kubernetes.default.svc. No other usage is guaranteed across distributions of Kubernetes clusters."
-                                     },
-                     "name":  "kube-root-ca.crt",
-                     "namespace":  "default"
-                 }
-}
+
